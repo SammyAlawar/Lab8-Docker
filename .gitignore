@@ -1,0 +1,6 @@
+.env
+*.pem
+*.pub
+node_modules/
+__pycache__/
+*.docx
